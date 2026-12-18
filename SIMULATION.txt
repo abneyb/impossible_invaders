@@ -1,0 +1,9 @@
+Impossible Invaders 2.15.1 — B-21 Unlock Cinematic
+Headless Engine 1.1; requires Node.js 18+ (no npm dependencies).
+From this directory:
+node test-release.cjs
+node test-unlock-video.cjs
+node simulate.cjs --game . --verify --seed 42 --frames 1200
+node simulate.cjs --game . --missions 100 --seed 142 --workers 24 --output validation-v215.jsonl
+Add --resume to recover completed missions after interruption.
+See README.md and VALIDATION.md.

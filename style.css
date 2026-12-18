@@ -1,0 +1,25 @@
+*{box-sizing:border-box}body{margin:0;background:#080b0a;color:#79ff83;font:14px monospace;text-align:center}main{max-width:680px;margin:auto;padding:12px}h1{font-size:clamp(22px,5vw,38px);letter-spacing:.15em;margin:8px 0 14px;text-shadow:0 0 12px #39ff56}.screen{position:relative;border:2px solid #315c39;border-radius:8px;overflow:hidden;background:#000;box-shadow:0 0 30px #143b20}canvas{display:block;width:100%;height:auto;image-rendering:auto}.screen:after{content:'';position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(transparent 0 3px,#0005 3px 4px)}.screen.clean:after{display:none}.controls{display:flex;justify-content:center;gap:8px;margin-top:10px;flex-wrap:wrap}button{font:inherit;color:#8aff91;background:#111b13;border:1px solid #42734a;padding:10px;cursor:pointer;touch-action:none}button:active{background:#285c30}p{color:#9aaa9c;font-size:12px}
+select{font:inherit;color:#8aff91;background:#111b13;border:1px solid #42734a;padding:8px;max-width:100%}
+
+.credits{margin-top:20px;border-top:1px solid #315c39;padding:12px 8px;color:#9aaa9c;line-height:1.6}.credits summary{cursor:pointer;color:#79ff83;padding:8px}.credits h2{font-size:18px;color:#79ff83}.credits h3{font-size:15px;color:#eee;margin-bottom:0}.credits .tribute{color:#ffd45c}.credits details{border:1px solid #315c39;padding:8px}
+
+body{background:radial-gradient(ellipse at top,#172c45,#050a13 70%);color:#a5eaff;font-family:system-ui,sans-serif}main{max-width:850px}h1{color:#e3f5ff;text-shadow:0 0 22px #42bfff;letter-spacing:.09em}.screen{border:1px solid #497a9c;box-shadow:0 0 40px #1679b333;border-radius:12px}canvas{image-rendering:auto}button,select{background:#101e31;color:#b9e8ff;border:1px solid #345c7b;border-radius:6px}button:hover{background:#203d56}p{color:#a5b9d0}.credits{border-color:#345c7b}.credits details{border-color:#345c7b}
+
+.hangar{margin:16px auto;padding:14px;border:1px solid #345c7b;border-radius:8px;background:#081322}.hangar summary{cursor:pointer;margin-bottom:12px}.hangar canvas{max-width:320px;margin:auto;background:radial-gradient(ellipse,#24354b,#050a13)}
+
+button:disabled,select:disabled{opacity:.5;cursor:not-allowed}
+#analyticsPanel{overflow-x:auto;text-align:left}#analyticsPanel h2{color:#71e6a1;text-align:center}#analyticsPanel table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.85rem}#analyticsPanel td,#analyticsPanel th{padding:6px;border-bottom:1px solid #345c7b;text-align:left}#analyticsPanel th{color:#71e6a1}
+
+/* Cinematic B-21 unlock interlude: browser-only, no gameplay changes. */
+#unlockVideo{width:min(960px,calc(100vw - 32px));max-height:calc(100dvh - 32px);padding:0;border:1px solid #8fa6b9;border-radius:14px;background:#08111f;color:#dfefff;box-shadow:0 24px 100px #000c;overflow:auto;text-align:center}
+#unlockVideo::backdrop{background:#020711e8}
+.unlock-head{padding:clamp(10px,2vw,22px) 16px 14px;background:linear-gradient(180deg,#162b40,#08111f)}
+.unlock-head p{margin:0 0 5px;font-size:12px;letter-spacing:.18em;font-weight:700;color:#ffd45c}
+#unlockVideoTitle{margin:0;font-size:clamp(19px,3.4vw,32px);letter-spacing:.08em;color:#e3f5ff;text-shadow:0 0 18px #59b5ff70;outline:none}
+#unlockVideoPlayer{display:block;width:100%;aspect-ratio:16/9;max-height:calc(100dvh - 190px);object-fit:contain;background:#000}
+.unlock-actions{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;padding:14px}
+.unlock-actions button{font-size:12px;letter-spacing:.045em;font-weight:650;padding:10px 15px}
+#unlockVideoSkip{background:#17394f;border-color:#5fadd9;color:#e3f5ff}
+#unlockVideoStatus{margin:0 12px 8px;color:#ffd45c}
+#unlockVideoStatus:empty{display:none}
+#unlockVideo button:focus-visible{outline:2px solid #ffd45c;outline-offset:3px}
